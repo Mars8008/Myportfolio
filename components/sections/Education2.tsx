@@ -29,13 +29,42 @@ export default function Education2() {
 											</li> */}
 											<li className="position-relative z-1 mb-3">
 												<div className="d-flex gap-2">
+													<p className="text-300 text-nowrap fw-regular mb-0">2020-2024:</p>
+													<div>
+														<span className="text-primary-2">Mongolian University of Science and Technology</span>
+														<p className="text-dark">Bachelor of Engineering</p>
+													</div>
+												</div>
+											
+											</li>
+											<li>
+												<div className="d-flex gap-2">
 													<p className="text-300 text-nowrap fw-regular mb-0">2024-2025:</p>
 													<div>
 														<span className="text-primary-2">PineCone Bootcamp Academy</span>
 														<p className="text-dark">Certification in Full Stack Web Developer</p>
 													</div>
 												</div>
-											</li>
+												</li>
+													<li>
+												<div className="d-flex gap-2">
+													<p className="text-300 text-nowrap fw-regular mb-0">2025-2026:</p>
+													<div>
+														<span className="text-primary-2">Mynd Symbol LLC</span>
+														<p className="text-dark">Full Stack Web Developer</p>
+													</div>
+												</div>
+												</li>
+															<li>
+												<div className="d-flex gap-2">
+													<p className="text-300 text-nowrap fw-regular mb-0">2026-Now:</p>
+													<div>
+														<span className="text-primary-2">University of the Potomac</span>
+														<p className="text-dark">Master of Software Engiiner</p>
+													</div>
+												</div>
+												</li>
+											
 											{/* <li className="position-relative z-1 mb-3">
 												<div className="d-flex gap-2">
 													<p className="text-300 text-nowrap fw-regular mb-0">2020-2024:</p>
